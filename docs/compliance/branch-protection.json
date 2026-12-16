@@ -1,0 +1,19 @@
+{
+  "provider": "github",
+  "repoId": "1493128861",
+  "workspace": "bosshog1031",
+  "repo": "gh-test",
+  "branch": "main",
+  "fetchedAt": "2026-12-16T04:41:18.629Z",
+  "summary": {
+    "branch": "main",
+    "pushBlocked": true,
+    "requirePassingBuild": true,
+    "requiredChecks": [
+      {
+        "context": "verify",
+        "appId": 15368
+      }
+    ]
+  }
+}

@@ -1,0 +1,24 @@
+{
+  "project": "gh-test",
+  "profile": "synthetic-fixture",
+  "ci": "github",
+  "branchProtection": {
+    "enforce": true,
+    "snapshotMaxAgeHours": 24
+  },
+  "ciPipeline": {
+    "workflow": "pr-governed",
+    "lanes": {
+      "pullRequest": {
+        "enabled": true,
+        "enforcement": "report-only",
+        "stepSet": "governance-core-report-only"
+      },
+      "main": {
+        "enabled": true,
+        "role": "none",
+        "stepSet": "main-archive"
+      }
+    }
+  }
+}

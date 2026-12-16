@@ -1,0 +1,8 @@
+{
+  "name": "synthetic-policy-fixture",
+  "private": true,
+  "scripts": {
+    "spec:policy": "node -e \"const a=require('node:assert/strict'), p=require('./docs/compliance/branch-protection.json'); a.equal(p.branch,'main'); a.equal(p.workspace+'/'+p.repo,'bosshog1031/gh-test'); a.equal(p.repoId,'1493128861'); a.equal(p.summary.pushBlocked,true); a.equal(p.summary.requirePassingBuild,true); a.deepEqual(p.summary.requiredChecks,[{context:'verify',appId:15368}])\" --",
+    "spec:verify": "node -e \"const a=require('node:assert/strict'), p=require('./docs/compliance/branch-protection.json'), c=require('./gatehouse.config.json'); a.equal(new Date(p.fetchedAt).toISOString(),p.fetchedAt); a.equal(p.provider,'github'); a.equal(c.ci,'github'); a.equal(c.branchProtection.enforce,true); a.equal(c.branchProtection.snapshotMaxAgeHours,24)\" --"
+  }
+}
